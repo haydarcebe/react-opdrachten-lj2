@@ -1,12 +1,13 @@
-import './App.css'
+import Clock from './Clock/Clock.jsx'
+import PageTimer from './Clock/pageTimer.jsx'
 
 function App() {
-
   return (
     <>
-      <h1>Opdracht 2 - UseEffect</h1>
+      <Clock />
+      <PageTimer />
     </>
-  )
+  );
 }
-
-export default App
+ 
+export default App;
