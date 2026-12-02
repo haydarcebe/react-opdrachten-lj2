@@ -4,10 +4,10 @@ import lookList from './components/bookList';
 
 function App() {
   return (
-    <Layout>
-      <Header />
-      <BookList />
-    </Layout>
+    <layout>
+      <header />
+      <bookList />
+    </layout>
   );
 }
 
